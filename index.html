@@ -305,8 +305,7 @@
             <div>
                 <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-slate-800 mb-2">
                     ระบบติดตามเงินยืมชั่วคราวใบยืมเหลือง (BD)</h1>
-                <p class="text-[15px] text-slate-500 font-light tracking-wide">ภาคบริการโลหิตแห่งชาติที่ 8 จ.นครสวรรค์
-                </p>
+                <p class="text-[15px] text-slate-500 font-light tracking-wide">R8</p>
             </div>
             <div class="flex items-center gap-4">
                 <span id="displayUser"
@@ -1417,7 +1416,7 @@
             <!-- Audit Metadata Preview -->
             <div class="mb-6 text-[11px] text-slate-400 bg-slate-50 px-4 py-2.5 rounded-xl border border-slate-100 flex flex-col gap-0.5">
                 <div><strong class="text-slate-500">ผู้ดึงข้อมูล:</strong> <span id="exportMetaUser">-</span></div>
-                <div><strong class="text-slate-500">แหล่งข้อมูล:</strong> ระบบติดตามเงินยืมชั่วคราวใบยืมเหลือง (BD Tracking System R8) - ภาคบริการโลหิตแห่งชาติที่ 8 จ.นครสวรรค์</div>
+                <div><strong class="text-slate-500">แหล่งข้อมูล:</strong> ระบบติดตามเงินยืมชั่วคราวใบยืมเหลือง (BD Tracking System R8) - R8</div>
             </div>
 
             <!-- Action Buttons -->
@@ -4114,7 +4113,7 @@
                 day: 'numeric'
             }) + ' เวลา ' + now.toLocaleTimeString('th-TH', { hour: '2-digit', minute: '2-digit', second: '2-digit' }) + ' น.';
             const exportedByText = document.getElementById('displayUser')?.innerText || currentUserContext || 'ไม่ระบุ';
-            const sourceText = 'ระบบติดตามเงินยืมชั่วคราวใบยืมเหลือง (BD Tracking System R8) - ภาคบริการโลหิตแห่งชาติที่ 8 จ.นครสวรรค์';
+            const sourceText = 'ระบบติดตามเงินยืมชั่วคราวใบยืมเหลือง (BD Tracking System R8) - R8';
             const fileDateStamp = `${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, '0')}${String(now.getDate()).padStart(2, '0')}_${String(now.getHours()).padStart(2, '0')}${String(now.getMinutes()).padStart(2, '0')}`;
             return { exportedAtText, exportedByText, sourceText, fileDateStamp };
         }
@@ -4156,7 +4155,7 @@
 
             const wsData = [
                 ['รายงานสรุปการติดตามเงินยืมชั่วคราวใบยืมเหลือง (BD)'],
-                ['ภาคบริการโลหิตแห่งชาติที่ 8 จ.นครสวรรค์'],
+                ['R8'],
                 [`ช่วงเวลาที่ดึงข้อมูล: ${periodLabel} | ประเภทงาน: ${jobTypeLabel} | สถานะ: ${statusLabel}`],
                 [`สรุปจำนวนรายการ: ทั้งหมด ${summary.totalCount} รายการ (กำลังดำเนินการ ${summary.pendingCount} | ปิดสมบูรณ์ ${summary.completedCount} | ยกเลิก ${summary.cancelledCount})`],
                 [],
@@ -4543,7 +4542,7 @@ ${oTag}body onload="setTimeout(function(){ window.print(); }, 400)">
         <div class="report-header">
             <div>
                 <h1 class="report-title">รายงานสรุปการติดตามเงินยืมชั่วคราวใบยืมเหลือง (BD)</h1>
-                <p class="report-subtitle">ภาคบริการโลหิตแห่งชาติที่ 8 จ.นครสวรรค์</p>
+                <p class="report-subtitle">R8</p>
                 <div class="filter-tags">
                     เงื่อนไขข้อมูล: ${escapeHTML(periodLabel)} &nbsp;|&nbsp; ประเภทงาน: ${escapeHTML(jobTypeLabel)} &nbsp;|&nbsp; สถานะ: ${escapeHTML(statusLabel)}
                 </div>
